@@ -1,0 +1,6 @@
+# Preserve exact benchmark inputs, evidence bytes and checksum manifest.
+* -text
+*.slx binary
+*.png binary
+*.gz binary
+*.xz binary

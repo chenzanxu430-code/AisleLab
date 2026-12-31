@@ -1,0 +1,3 @@
+tick,order,age,pending,free,opportunity,poolSize,seeded,poolPosition,inPool,immediate,selected,robot,bestPickup,agentPickup,span,fillRank,deadline
+1,13,0,12,116,0,0,0,0,0,0,0,0,0,0,0,0,-1
+2,13,1,12,116,1,12,1,2,1,1,1,124,9,9,10,0,41

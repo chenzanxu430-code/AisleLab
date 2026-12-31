@@ -1,0 +1,31 @@
+{
+  "original_exports": {
+    "study35.csv": {
+      "rows": 946560,
+      "sha256_original_bytes": "36b607025c5f1e55f77f0f999d59ee81a7810c9a596bc00434f3e6445ab60541"
+    },
+    "four35.csv": {
+      "rows": 94656,
+      "sha256_original_bytes": "de87fe6d18a03bb8f034a8d990ed45abd17e3e5b6b2e969091805ecb90721bd9"
+    },
+    "legacyBias35.csv": {
+      "rows": 94656,
+      "sha256_original_bytes": "d08db0530be6e89546db36ac010cba377d48ef8987d5c7a361c7cdf590e7bb5c"
+    }
+  },
+  "sha256": {
+    "benchmark/fast35.cpp": "c22d1ea5776b2d2d3f5692778d9db83b0bb0865e7db622ecc6dfa04cf8ffff39",
+    "data/holdout35.csv": "a96185d6e6f424b746286b5e0fd0b0e442c84eb3911f9a09c22577f4cbd410c6",
+    "data/windows35.csv": "3ca26a2d93f550c7b488fd11da1aa4282fd9e3d596f5a77fce53cae056fddffd",
+    "data/windows34.csv": "655372042d89a1d1e53f7fbd5f3338c8c9b98c0379a3a73a8e278e41b62de46d",
+    "data/source35.json": "2117fe6bfc336ca415140c9fd7c24c11edc94604bf250cd0f8a4f79c37e9fe6b",
+    "native/maps35.txt": "969639d2c6ffe131bc607801e21e45170d8396860363a7e7e3dd627365d03571",
+    "native/policy31.json": "fd3df06ce3b077c7d35e835ab618d96e02c31fb8bfebf7f081705ab4b300d6e1",
+    "extension/priority.json": "50e83e89e808a99589e2e76e5538a64db96773efd2691a3c9802ebe7f83bcf59",
+    "native/fusion32.json": "00110d430d0196d06a6065a7f1c5af39d0c3616a5305d9252d07dd98f675c965",
+    "native/policy33.json": "9793178814d21a65d50d789b6bedbe98c642627e8c21743e4791ab1e42972bdc",
+    "native/policy34.json": "63ea03a3a331a69f1d02d77cabc9a16d8c587d2a1103b1df5c9deb65c28a0900",
+    "native/policy35.json": "205b049f234d7c0c2d648769d9834ab8b9cf4d3e87228a94f54cceebb8fee29f",
+    "benchmark/episodes.csv.gz": "91709b0201e20ca53896425b7174e553414d1ae038428d3cc0016e1c926ee3bc"
+  }
+}

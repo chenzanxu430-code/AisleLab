@@ -1,0 +1,8 @@
+GNU Octave 11.3.0. One native Fixed35 trace, window 974230, 128 robots, layout 8, burst, no outage.
+The two source files differ only by Fixed35 membership in two policy lists at lines 74 and 86.
+The trace contains 252 samples. Reviews at ticks 116 and 118 used 270 and 266 extra steps, 536 total.
+Original auditor rejected the trace at line 96 with "unexpected branch cost".
+It classified Fixed35 outside the review group and required zero branch cost at every tick.
+Updated auditor accepted the identical trace with 192 deliveries, 2 reviews and 1 override.
+Negative controls passed. A zero-cost review triggered "missing replay cost". A hidden required review triggered "review timing".
+PASS. The change concerns trace validation. The scheduler, inputs and trajectory stayed fixed.

@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1096" viewBox="0 0 1440 1096" role="img" aria-labelledby="headline desc">
+<title id="headline">Dispatch comparisons for 128 robots</title>
+<desc id="desc">Changes in simulated throughput, energy per order, urgent mean and ordinary latency against each baseline, followed by a breakdown against Carry36 for each warehouse layout. Positive changes in throughput and negative changes in energy or latency are improvements.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1440" height="1096" rx="0" fill="#071827"/>
+<text x="46" y="42" font-size="16" fill="#8bccff" font-weight="700" text-anchor="start">AISLELAB    /    37     •     128 ROBOTS     /     192 ORDERS PER SHIFT</text>
+<text x="46" y="94" font-size="39" fill="#f4f8f4" font-weight="700" text-anchor="start">Do throughput, energy and urgent latency improve together?</text>
+<text x="46" y="129" font-size="20" fill="#b3c7d4" font-weight="400" text-anchor="start">Day-weighted changes. Higher throughput helps. Lower energy use and shorter waits help.</text>
+<text x="1390" y="128" font-size="17" fill="#63e5bc" font-weight="700" text-anchor="end">Improved</text>
+<text x="1285" y="128" font-size="17" fill="#ff9d82" font-weight="700" text-anchor="end">Worse</text>
+<rect x="36" y="153" width="1368" height="338" rx="18" fill="#0e2638"/>
+<text x="58" y="190" font-size="25" fill="#f4f8f4" font-weight="700" text-anchor="start">Beyond the development subset</text>
+<text x="1380" y="189" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="end">36,547 matched scenarios   /   800-step ceiling</text>
+<text x="58" y="227" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="start">MODEL VS REFERENCE</text>
+<text x="356" y="227" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="start">RELEASE</text>
+<text x="636" y="227" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">THROUGHPUT</text>
+<text x="812" y="227" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">Wh / ORDER</text>
+<text x="992" y="227" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">URGENT MEAN</text>
+<text x="1182" y="227" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">ORDINARY P95</text>
+<text x="1379" y="227" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">ORDINARY P99</text>
+<rect x="57" y="238" width="1325" height="1" rx="0" fill="#2d475b"/>
+<text x="58" y="268" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">Main37 vs Fixed35</text>
+<text x="356" y="268" font-size="19" fill="#b3c7d4" font-weight="400" text-anchor="start">Natural</text>
+<text x="636" y="268" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.728%</text>
+<text x="812" y="268" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.138%</text>
+<text x="992" y="268" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.829 s</text>
+<text x="1182" y="268" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-1.956 s</text>
+<text x="1379" y="268" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-1.613 s</text>
+<text x="58" y="301" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">Main37 vs Fixed35</text>
+<text x="356" y="301" font-size="19" fill="#b3c7d4" font-weight="400" text-anchor="start">Burst</text>
+<text x="636" y="301" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.890%</text>
+<text x="812" y="301" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.261%</text>
+<text x="992" y="301" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.610 s</text>
+<text x="1182" y="301" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-3.331 s</text>
+<text x="1379" y="301" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-2.896 s</text>
+<rect x="57" y="318" width="1325" height="1" rx="0" fill="#2d475b"/>
+<text x="58" y="348" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">Main37 vs Carry36</text>
+<text x="356" y="348" font-size="19" fill="#b3c7d4" font-weight="400" text-anchor="start">Natural</text>
+<text x="636" y="348" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.718%</text>
+<text x="812" y="348" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.135%</text>
+<text x="992" y="348" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.829 s</text>
+<text x="1182" y="348" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-1.936 s</text>
+<text x="1379" y="348" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-1.579 s</text>
+<text x="58" y="381" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">Main37 vs Carry36</text>
+<text x="356" y="381" font-size="19" fill="#b3c7d4" font-weight="400" text-anchor="start">Burst</text>
+<text x="636" y="381" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.875%</text>
+<text x="812" y="381" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.257%</text>
+<text x="992" y="381" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.610 s</text>
+<text x="1182" y="381" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-3.306 s</text>
+<text x="1379" y="381" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-2.858 s</text>
+<rect x="57" y="398" width="1325" height="1" rx="0" fill="#2d475b"/>
+<text x="58" y="428" font-size="20" fill="#ffcb73" font-weight="700" text-anchor="start">Tight37 vs Carry36</text>
+<text x="356" y="428" font-size="19" fill="#b3c7d4" font-weight="400" text-anchor="start">Natural</text>
+<text x="636" y="428" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.692%</text>
+<text x="812" y="428" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.130%</text>
+<text x="992" y="428" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.829 s</text>
+<text x="1182" y="428" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-1.907 s</text>
+<text x="1379" y="428" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-1.522 s</text>
+<text x="58" y="461" font-size="20" fill="#ffcb73" font-weight="700" text-anchor="start">Tight37 vs Carry36</text>
+<text x="356" y="461" font-size="19" fill="#b3c7d4" font-weight="400" text-anchor="start">Burst</text>
+<text x="636" y="461" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.850%</text>
+<text x="812" y="461" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.253%</text>
+<text x="992" y="461" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.610 s</text>
+<text x="1182" y="461" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-3.282 s</text>
+<text x="1379" y="461" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-2.801 s</text>
+<text x="46" y="521" font-size="17" fill="#b3c7d4" font-weight="400" text-anchor="start">Tight37 is a retrospective stress test using the smaller realized step count of the two controls.</text>
+<text x="46" y="569" font-size="26" fill="#f4f8f4" font-weight="700" text-anchor="start">Main37 vs Carry36 in each layout</text>
+<text x="1390" y="569" font-size="18" fill="#b3c7d4" font-weight="400" text-anchor="end">All 42,792 scenarios, including development</text>
+<text x="57" y="641" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="start">LAYOUT</text>
+<text x="238" y="606" font-size="17" fill="#8bccff" font-weight="700" text-anchor="start">NATURAL ARRIVALS</text>
+<text x="852" y="606" font-size="17" fill="#8bccff" font-weight="700" text-anchor="start">BURST ARRIVALS</text>
+<text x="380" y="641" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">THROUGHPUT</text>
+<text x="565" y="641" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">Wh / ORDER</text>
+<text x="759" y="641" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">URGENT MEAN</text>
+<text x="994" y="641" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">THROUGHPUT</text>
+<text x="1180" y="641" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">Wh / ORDER</text>
+<text x="1379" y="641" font-size="15" fill="#b3c7d4" font-weight="700" text-anchor="end">URGENT MEAN</text>
+<rect x="36" y="649" width="1368" height="40" rx="7" fill="#0e2638"/>
+<text x="58" y="676" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">01</text>
+<text x="380" y="676" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.367%</text>
+<text x="565" y="676" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.012%</text>
+<text x="759" y="676" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.523 s</text>
+<text x="994" y="676" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.466%</text>
+<text x="1180" y="676" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.062%</text>
+<text x="1379" y="676" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.626 s</text>
+<text x="58" y="718" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">02</text>
+<text x="380" y="718" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.382%</text>
+<text x="565" y="718" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.033%</text>
+<text x="759" y="718" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.750 s</text>
+<text x="994" y="718" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.362%</text>
+<text x="1180" y="718" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.065%</text>
+<text x="1379" y="718" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.526 s</text>
+<rect x="36" y="733" width="1368" height="40" rx="7" fill="#0e2638"/>
+<text x="58" y="760" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">03</text>
+<text x="380" y="760" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+1.162%</text>
+<text x="565" y="760" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.306%</text>
+<text x="759" y="760" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.760 s</text>
+<text x="994" y="760" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+1.342%</text>
+<text x="1180" y="760" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.415%</text>
+<text x="1379" y="760" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.494 s</text>
+<text x="58" y="802" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">04</text>
+<text x="380" y="802" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.754%</text>
+<text x="565" y="802" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.097%</text>
+<text x="759" y="802" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.681 s</text>
+<text x="994" y="802" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.699%</text>
+<text x="1180" y="802" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.100%</text>
+<text x="1379" y="802" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.554 s</text>
+<rect x="36" y="817" width="1368" height="40" rx="7" fill="#0e2638"/>
+<text x="58" y="844" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">05</text>
+<text x="380" y="844" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.778%</text>
+<text x="565" y="844" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.089%</text>
+<text x="759" y="844" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.686 s</text>
+<text x="994" y="844" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.830%</text>
+<text x="1180" y="844" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.200%</text>
+<text x="1379" y="844" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.683 s</text>
+<text x="58" y="886" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">06</text>
+<text x="110" y="886" font-size="16" fill="#8bccff" font-weight="400" text-anchor="start">Transfer</text>
+<text x="380" y="886" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.820%</text>
+<text x="565" y="886" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.132%</text>
+<text x="759" y="886" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.825 s</text>
+<text x="994" y="886" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.919%</text>
+<text x="1180" y="886" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.252%</text>
+<text x="1379" y="886" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.547 s</text>
+<rect x="36" y="901" width="1368" height="40" rx="7" fill="#0e2638"/>
+<text x="58" y="928" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">07</text>
+<text x="110" y="928" font-size="16" fill="#8bccff" font-weight="400" text-anchor="start">Transfer</text>
+<text x="380" y="928" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.813%</text>
+<text x="565" y="928" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.188%</text>
+<text x="759" y="928" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.846 s</text>
+<text x="994" y="928" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+1.007%</text>
+<text x="1180" y="928" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.255%</text>
+<text x="1379" y="928" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.625 s</text>
+<text x="58" y="970" font-size="20" fill="#f4f8f4" font-weight="700" text-anchor="start">08</text>
+<text x="110" y="970" font-size="16" fill="#8bccff" font-weight="400" text-anchor="start">Transfer</text>
+<text x="380" y="970" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.733%</text>
+<text x="565" y="970" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.168%</text>
+<text x="759" y="970" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.946 s</text>
+<text x="994" y="970" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">+0.970%</text>
+<text x="1180" y="970" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.462%</text>
+<text x="1379" y="970" font-size="20" fill="#63e5bc" font-weight="700" text-anchor="end">-0.873 s</text>
+<rect x="36" y="994" width="1368" height="1" rx="0" fill="#2d475b"/>
+<text x="46" y="1031" font-size="17" fill="#b3c7d4" font-weight="400" text-anchor="start">The development subset uses date IDs 1–120 and layouts 1–5 together. Layouts 6–8 are excluded from this subset.</text>
+<text x="46" y="1064" font-size="17" fill="#b3c7d4" font-weight="400" text-anchor="start">One retailer supplies the transaction lines. Travel, priorities, outages and service are simulated. Changes refer to averages.</text>
+</g>
+</svg>

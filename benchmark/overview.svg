@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="646" viewBox="0 0 1200 646" role="img" aria-labelledby="title desc">
+<title id="title">When a faster P95 hides a slower P99</title>
+<desc id="desc">Within each fleet and release pattern, count runs with a lower ordinary P95 than Neural35. The orange segments also have a higher P99. No such runs occur with Fixed35.</desc>
+<rect width="1200" height="646" fill="#F8FAFB"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44" y="42" fill="#007C78" font-weight="700" font-size="15" text-anchor="start">AISLELAB     /     MATCHED EPISODES</text>
+<text x="44" y="89" fill="#122E46" font-weight="700" font-size="36" text-anchor="start">When a faster P95 hides a slower P99</text>
+<text x="44" y="124" fill="#456177" font-weight="400" font-size="19" text-anchor="start">Each bar counts runs where ordinary orders had a lower P95 than under Neural35.</text>
+<rect x="44.00" y="150" width="16.00" height="16" fill="#007C78"/>
+<text x="70" y="165" fill="#122E46" font-weight="700" font-size="17" text-anchor="start">P99 held or fell</text>
+<rect x="240.00" y="150" width="16.00" height="16" fill="#BA512F"/>
+<text x="266" y="165" fill="#122E46" font-weight="700" font-size="17" text-anchor="start">P99 rose</text>
+<text x="1154" y="165" fill="#456177" font-weight="400" font-size="16" text-anchor="end">Both variants allow up to two reviews.</text>
+<text x="44" y="211" fill="#456177" font-weight="700" font-size="13" text-anchor="start">ROBOTS</text>
+<text x="140" y="211" fill="#456177" font-weight="700" font-size="13" text-anchor="start">RELEASE</text>
+<text x="241" y="211" fill="#456177" font-weight="700" font-size="13" text-anchor="middle">POLICY</text>
+<text x="980" y="211" fill="#456177" font-weight="700" font-size="13" text-anchor="end">P95 WINS</text>
+<text x="1154" y="211" fill="#BA512F" font-weight="700" font-size="13" text-anchor="end">WITH P99 LOSS</text>
+<text x="310.0" y="211" fill="#456177" font-weight="400" font-size="13" text-anchor="middle">0</text>
+<rect x="310.00" y="224" width="1.00" height="348" fill="#DCE5E9"/>
+<text x="440.0" y="211" fill="#456177" font-weight="400" font-size="13" text-anchor="middle">500</text>
+<rect x="440.00" y="224" width="1.00" height="348" fill="#DCE5E9"/>
+<text x="570.0" y="211" fill="#456177" font-weight="400" font-size="13" text-anchor="middle">1,000</text>
+<rect x="570.00" y="224" width="1.00" height="348" fill="#DCE5E9"/>
+<text x="700.0" y="211" fill="#456177" font-weight="400" font-size="13" text-anchor="middle">1,500</text>
+<rect x="700.00" y="224" width="1.00" height="348" fill="#DCE5E9"/>
+<text x="830.0" y="211" fill="#456177" font-weight="400" font-size="13" text-anchor="middle">2,000</text>
+<rect x="830.00" y="224" width="1.00" height="348" fill="#DCE5E9"/>
+<rect x="44.00" y="223" width="1110.00" height="1" fill="#CFDCE2"/>
+<text x="44" y="272" fill="#122E46" font-weight="700" font-size="21" text-anchor="start">32</text>
+<text x="140" y="271" fill="#456177" font-weight="400" font-size="16" text-anchor="start">Natural</text>
+<text x="282" y="256" fill="#122E46" font-weight="400" font-size="16" text-anchor="end">Four35</text>
+<rect x="310.00" y="240" width="393.90" height="21" fill="#007C78"/>
+<rect x="703.90" y="240" width="145.60" height="21" fill="#BA512F"/>
+<text x="980" y="257" fill="#122E46" font-weight="700" font-size="18" text-anchor="end">2,075</text>
+<text x="1154" y="257" fill="#BA512F" font-weight="700" font-size="18" text-anchor="end">560  (27.0%)</text>
+<text x="282" y="290" fill="#122E46" font-weight="700" font-size="16" text-anchor="end">Fixed35</text>
+<rect x="310.00" y="274" width="392.08" height="21" fill="#007C78"/>
+<text x="980" y="291" fill="#122E46" font-weight="700" font-size="18" text-anchor="end">1,508</text>
+<text x="1154" y="291" fill="#007C78" font-weight="700" font-size="18" text-anchor="end">0  (0.0%)</text>
+<rect x="44.00" y="310" width="1110.00" height="1" fill="#CFDCE2"/>
+<text x="44" y="359" fill="#122E46" font-weight="700" font-size="21" text-anchor="start">32</text>
+<text x="140" y="358" fill="#456177" font-weight="400" font-size="16" text-anchor="start">Burst</text>
+<text x="282" y="343" fill="#122E46" font-weight="400" font-size="16" text-anchor="end">Four35</text>
+<rect x="310.00" y="327" width="322.92" height="21" fill="#007C78"/>
+<rect x="632.92" y="327" width="107.64" height="21" fill="#BA512F"/>
+<text x="980" y="344" fill="#122E46" font-weight="700" font-size="18" text-anchor="end">1,656</text>
+<text x="1154" y="344" fill="#BA512F" font-weight="700" font-size="18" text-anchor="end">414  (25.0%)</text>
+<text x="282" y="377" fill="#122E46" font-weight="700" font-size="16" text-anchor="end">Fixed35</text>
+<rect x="310.00" y="361" width="325.00" height="21" fill="#007C78"/>
+<text x="980" y="378" fill="#122E46" font-weight="700" font-size="18" text-anchor="end">1,250</text>
+<text x="1154" y="378" fill="#007C78" font-weight="700" font-size="18" text-anchor="end">0  (0.0%)</text>
+<rect x="44.00" y="397" width="1110.00" height="1" fill="#CFDCE2"/>
+<text x="44" y="446" fill="#122E46" font-weight="700" font-size="21" text-anchor="start">128</text>
+<text x="140" y="445" fill="#456177" font-weight="400" font-size="16" text-anchor="start">Natural</text>
+<text x="282" y="430" fill="#122E46" font-weight="400" font-size="16" text-anchor="end">Four35</text>
+<rect x="310.00" y="414" width="444.08" height="21" fill="#007C78"/>
+<rect x="754.08" y="414" width="97.76" height="21" fill="#BA512F"/>
+<text x="980" y="431" fill="#122E46" font-weight="700" font-size="18" text-anchor="end">2,084</text>
+<text x="1154" y="431" fill="#BA512F" font-weight="700" font-size="18" text-anchor="end">376  (18.0%)</text>
+<text x="282" y="464" fill="#122E46" font-weight="700" font-size="16" text-anchor="end">Fixed35</text>
+<rect x="310.00" y="448" width="431.34" height="21" fill="#007C78"/>
+<text x="980" y="465" fill="#122E46" font-weight="700" font-size="18" text-anchor="end">1,659</text>
+<text x="1154" y="465" fill="#007C78" font-weight="700" font-size="18" text-anchor="end">0  (0.0%)</text>
+<rect x="44.00" y="484" width="1110.00" height="1" fill="#CFDCE2"/>
+<text x="44" y="533" fill="#122E46" font-weight="700" font-size="21" text-anchor="start">128</text>
+<text x="140" y="532" fill="#456177" font-weight="400" font-size="16" text-anchor="start">Burst</text>
+<text x="282" y="517" fill="#122E46" font-weight="400" font-size="16" text-anchor="end">Four35</text>
+<rect x="310.00" y="501" width="332.80" height="21" fill="#007C78"/>
+<rect x="642.80" y="501" width="56.94" height="21" fill="#BA512F"/>
+<text x="980" y="518" fill="#122E46" font-weight="700" font-size="18" text-anchor="end">1,499</text>
+<text x="1154" y="518" fill="#BA512F" font-weight="700" font-size="18" text-anchor="end">219  (14.6%)</text>
+<text x="282" y="551" fill="#122E46" font-weight="700" font-size="16" text-anchor="end">Fixed35</text>
+<rect x="310.00" y="535" width="331.76" height="21" fill="#007C78"/>
+<text x="980" y="552" fill="#122E46" font-weight="700" font-size="18" text-anchor="end">1,276</text>
+<text x="1154" y="552" fill="#007C78" font-weight="700" font-size="18" text-anchor="end">0  (0.0%)</text>
+<rect x="44.00" y="571" width="1110.00" height="1" fill="#CFDCE2"/>
+<text x="44" y="605" fill="#456177" font-weight="400" font-size="16" text-anchor="start">Per fleet and policy, natural releases cover 23,664 runs and changed bursts cover 19,128 runs.</text>
+<text x="44" y="629" fill="#456177" font-weight="400" font-size="16" text-anchor="start">Percentages use each policy’s own P95 wins. Fixed35 adds P99 and maximum-delay checks.</text>
+</g>
+</svg>

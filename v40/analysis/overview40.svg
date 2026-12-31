@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="924" viewBox="0 0 1320 924" role="img" aria-labelledby="title description">
+<title id="title">Mean performance, extreme delays and host runtime for Main40</title>
+<desc id="description">A dot represents the improvement in a date-weighted mean. Lines show 95 percent month-bootstrap intervals. The second section shows exit delays above four minutes. Timings use the smaller host sample.</desc>
+<rect x="0" y="0" width="1320" height="924" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1320" height="108" fill="#122F49"/>
+<text x="36.00" y="45" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="32" fill="#FFFFFF">Main40 on the 128-robot replay</text>
+<text x="36.00" y="80" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="20" fill="#C6E5ED">36,437 scenarios outside development    /    8 layouts    /    1 retailer</text>
+<text x="1280.00" y="45" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#8FDED1">V40     /     AISLELAB</text>
+<text x="36.00" y="146" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#122F49">Averages across dates</text>
+<text x="1280.00" y="145" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal" font-size="18" fill="#455D6D">Right of zero favors Main40. Bars show paired 95% month intervals.</text>
+<rect x="32" y="163" width="1256" height="44" fill="#EFF5F7"/>
+<text x="46.00" y="192" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="17" fill="#455D6D">Control</text>
+<text x="168.00" y="192" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="17" fill="#455D6D">Release</text>
+<text x="46.00" y="246" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#122F49">Main38</text>
+<text x="168.00" y="246" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="18" fill="#455D6D">Natural</text>
+<text x="46.00" y="294" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#122F49">Main38</text>
+<text x="168.00" y="294" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="18" fill="#455D6D">Burst</text>
+<line x1="34.00" y1="309" x2="1286.00" y2="309" stroke="#C8D6DD" stroke-width="1"/>
+<text x="46.00" y="342" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#122F49">Main39</text>
+<text x="168.00" y="342" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="18" fill="#455D6D">Natural</text>
+<text x="46.00" y="390" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#122F49">Main39</text>
+<text x="168.00" y="390" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="18" fill="#455D6D">Burst</text>
+<line x1="34.00" y1="405" x2="1286.00" y2="405" stroke="#C8D6DD" stroke-width="1"/>
+<text x="46.00" y="438" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#122F49">Fixed39</text>
+<text x="168.00" y="438" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="18" fill="#455D6D">Natural</text>
+<text x="46.00" y="486" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#122F49">Fixed39</text>
+<text x="168.00" y="486" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="18" fill="#455D6D">Burst</text>
+<text x="292.00" y="192" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#122F49">Throughput gain (%)</text>
+<line x1="276.00" y1="175" x2="276.00" y2="500" stroke="#C8D6DD" stroke-width="1"/>
+<line x1="301.00" y1="215" x2="301.00" y2="501" stroke="#808F99" stroke-width="1.6"/>
+<text x="301.00" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-weight="normal" font-size="15" fill="#455D6D">0</text>
+<line x1="469.79" y1="239" x2="507.00" y2="239" stroke="#006D68" stroke-width="3"/>
+<line x1="469.79" y1="232" x2="469.79" y2="246" stroke="#006D68" stroke-width="2"/>
+<line x1="507.00" y1="232" x2="507.00" y2="246" stroke="#006D68" stroke-width="2"/>
+<circle cx="488.61" cy="239" r="6" fill="#006D68"/>
+<text x="603.00" y="246" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+1.172</text>
+<line x1="471.75" y1="287" x2="505.61" y2="287" stroke="#006D68" stroke-width="3"/>
+<line x1="471.75" y1="280" x2="471.75" y2="294" stroke="#006D68" stroke-width="2"/>
+<line x1="505.61" y1="280" x2="505.61" y2="294" stroke="#006D68" stroke-width="2"/>
+<circle cx="489.52" cy="287" r="6" fill="#006D68"/>
+<text x="603.00" y="294" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+1.177</text>
+<line x1="336.08" y1="335" x2="362.81" y2="335" stroke="#006D68" stroke-width="3"/>
+<line x1="336.08" y1="328" x2="336.08" y2="342" stroke="#006D68" stroke-width="2"/>
+<line x1="362.81" y1="328" x2="362.81" y2="342" stroke="#006D68" stroke-width="2"/>
+<circle cx="349.57" cy="335" r="6" fill="#006D68"/>
+<text x="603.00" y="342" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.303</text>
+<line x1="392.35" y1="383" x2="421.06" y2="383" stroke="#006D68" stroke-width="3"/>
+<line x1="392.35" y1="376" x2="392.35" y2="390" stroke="#006D68" stroke-width="2"/>
+<line x1="421.06" y1="376" x2="421.06" y2="390" stroke="#006D68" stroke-width="2"/>
+<circle cx="407.52" cy="383" r="6" fill="#006D68"/>
+<text x="603.00" y="390" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.665</text>
+<line x1="427.71" y1="431" x2="461.77" y2="431" stroke="#006D68" stroke-width="3"/>
+<line x1="427.71" y1="424" x2="427.71" y2="438" stroke="#006D68" stroke-width="2"/>
+<line x1="461.77" y1="424" x2="461.77" y2="438" stroke="#006D68" stroke-width="2"/>
+<circle cx="445.21" cy="431" r="6" fill="#006D68"/>
+<text x="603.00" y="438" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.901</text>
+<line x1="462.85" y1="479" x2="495.94" y2="479" stroke="#006D68" stroke-width="3"/>
+<line x1="462.85" y1="472" x2="462.85" y2="486" stroke="#006D68" stroke-width="2"/>
+<line x1="495.94" y1="472" x2="495.94" y2="486" stroke="#006D68" stroke-width="2"/>
+<circle cx="480.20" cy="479" r="6" fill="#006D68"/>
+<text x="603.00" y="486" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+1.119</text>
+<text x="626.00" y="192" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#122F49">Energy saved (%)</text>
+<line x1="610.00" y1="175" x2="610.00" y2="500" stroke="#C8D6DD" stroke-width="1"/>
+<line x1="635.00" y1="215" x2="635.00" y2="501" stroke="#808F99" stroke-width="1.6"/>
+<text x="635.00" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-weight="normal" font-size="15" fill="#455D6D">0</text>
+<line x1="722.93" y1="239" x2="748.29" y2="239" stroke="#006D68" stroke-width="3"/>
+<line x1="722.93" y1="232" x2="722.93" y2="246" stroke="#006D68" stroke-width="2"/>
+<line x1="748.29" y1="232" x2="748.29" y2="246" stroke="#006D68" stroke-width="2"/>
+<circle cx="735.57" cy="239" r="6" fill="#006D68"/>
+<text x="937.00" y="246" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.207</text>
+<line x1="826.36" y1="287" x2="841.00" y2="287" stroke="#006D68" stroke-width="3"/>
+<line x1="826.36" y1="280" x2="826.36" y2="294" stroke="#006D68" stroke-width="2"/>
+<line x1="841.00" y1="280" x2="841.00" y2="294" stroke="#006D68" stroke-width="2"/>
+<circle cx="834.09" cy="287" r="6" fill="#006D68"/>
+<text x="937.00" y="294" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.409</text>
+<line x1="681.96" y1="335" x2="698.60" y2="335" stroke="#006D68" stroke-width="3"/>
+<line x1="681.96" y1="328" x2="681.96" y2="342" stroke="#006D68" stroke-width="2"/>
+<line x1="698.60" y1="328" x2="698.60" y2="342" stroke="#006D68" stroke-width="2"/>
+<circle cx="690.33" cy="335" r="6" fill="#006D68"/>
+<text x="937.00" y="342" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.114</text>
+<line x1="790.59" y1="383" x2="809.70" y2="383" stroke="#006D68" stroke-width="3"/>
+<line x1="790.59" y1="376" x2="790.59" y2="390" stroke="#006D68" stroke-width="2"/>
+<line x1="809.70" y1="376" x2="809.70" y2="390" stroke="#006D68" stroke-width="2"/>
+<circle cx="800.64" cy="383" r="6" fill="#006D68"/>
+<text x="937.00" y="390" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.340</text>
+<line x1="688.94" y1="431" x2="709.97" y2="431" stroke="#006D68" stroke-width="3"/>
+<line x1="688.94" y1="424" x2="688.94" y2="438" stroke="#006D68" stroke-width="2"/>
+<line x1="709.97" y1="424" x2="709.97" y2="438" stroke="#006D68" stroke-width="2"/>
+<circle cx="699.93" cy="431" r="6" fill="#006D68"/>
+<text x="937.00" y="438" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.133</text>
+<line x1="780.76" y1="479" x2="799.74" y2="479" stroke="#006D68" stroke-width="3"/>
+<line x1="780.76" y1="472" x2="780.76" y2="486" stroke="#006D68" stroke-width="2"/>
+<line x1="799.74" y1="472" x2="799.74" y2="486" stroke="#006D68" stroke-width="2"/>
+<circle cx="790.78" cy="479" r="6" fill="#006D68"/>
+<text x="937.00" y="486" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.320</text>
+<text x="960.00" y="192" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#122F49">Urgent time saved (s)</text>
+<line x1="944.00" y1="175" x2="944.00" y2="500" stroke="#C8D6DD" stroke-width="1"/>
+<line x1="969.00" y1="215" x2="969.00" y2="501" stroke="#808F99" stroke-width="1.6"/>
+<text x="969.00" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-weight="normal" font-size="15" fill="#455D6D">0</text>
+<line x1="1132.27" y1="239" x2="1175.00" y2="239" stroke="#006D68" stroke-width="3"/>
+<line x1="1132.27" y1="232" x2="1132.27" y2="246" stroke="#006D68" stroke-width="2"/>
+<line x1="1175.00" y1="232" x2="1175.00" y2="246" stroke="#006D68" stroke-width="2"/>
+<circle cx="1153.39" cy="239" r="6" fill="#006D68"/>
+<text x="1271.00" y="246" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.871</text>
+<line x1="1142.41" y1="287" x2="1163.13" y2="287" stroke="#006D68" stroke-width="3"/>
+<line x1="1142.41" y1="280" x2="1142.41" y2="294" stroke="#006D68" stroke-width="2"/>
+<line x1="1163.13" y1="280" x2="1163.13" y2="294" stroke="#006D68" stroke-width="2"/>
+<circle cx="1153.06" cy="287" r="6" fill="#006D68"/>
+<text x="1271.00" y="294" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.869</text>
+<line x1="1005.88" y1="335" x2="1031.55" y2="335" stroke="#006D68" stroke-width="3"/>
+<line x1="1005.88" y1="328" x2="1005.88" y2="342" stroke="#006D68" stroke-width="2"/>
+<line x1="1031.55" y1="328" x2="1031.55" y2="342" stroke="#006D68" stroke-width="2"/>
+<circle cx="1018.64" cy="335" r="6" fill="#006D68"/>
+<text x="1271.00" y="342" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.234</text>
+<line x1="1023.09" y1="383" x2="1039.71" y2="383" stroke="#006D68" stroke-width="3"/>
+<line x1="1023.09" y1="376" x2="1023.09" y2="390" stroke="#006D68" stroke-width="2"/>
+<line x1="1039.71" y1="376" x2="1039.71" y2="390" stroke="#006D68" stroke-width="2"/>
+<circle cx="1031.44" cy="383" r="6" fill="#006D68"/>
+<text x="1271.00" y="390" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.295</text>
+<line x1="1016.69" y1="431" x2="1043.52" y2="431" stroke="#006D68" stroke-width="3"/>
+<line x1="1016.69" y1="424" x2="1016.69" y2="438" stroke="#006D68" stroke-width="2"/>
+<line x1="1043.52" y1="424" x2="1043.52" y2="438" stroke="#006D68" stroke-width="2"/>
+<circle cx="1030.12" cy="431" r="6" fill="#006D68"/>
+<text x="1271.00" y="438" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.289</text>
+<line x1="1032.72" y1="479" x2="1048.81" y2="479" stroke="#006D68" stroke-width="3"/>
+<line x1="1032.72" y1="472" x2="1032.72" y2="486" stroke="#006D68" stroke-width="2"/>
+<line x1="1048.81" y1="472" x2="1048.81" y2="486" stroke="#006D68" stroke-width="2"/>
+<circle cx="1040.68" cy="479" r="6" fill="#006D68"/>
+<text x="1271.00" y="486" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#006D68">+0.339</text>
+<g transform="translate(0,96)">
+<line x1="32.00" y1="440" x2="1288.00" y2="440" stroke="#C8D6DD" stroke-width="1"/>
+<text x="36.00" y="479" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="23" fill="#122F49">Orders exiting over 240 seconds later than under Carry36</text>
+<rect x="32" y="495" width="1256" height="40" fill="#EFF5F7"/>
+<text x="46.00" y="522" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="17" fill="#455D6D">Release</text>
+<text x="325.00" y="522" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="17" fill="#455D6D">Main38</text>
+<text x="490.00" y="522" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="17" fill="#455D6D">Main39</text>
+<text x="660.00" y="522" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="17" fill="#455D6D">Fixed39</text>
+<text x="960.00" y="522" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="17" fill="#455D6D">Main40</text>
+<text x="1254.00" y="522" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="17" fill="#455D6D">Change vs Main39</text>
+<text x="46.00" y="570" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="19" fill="#122F49">Natural</text>
+<text x="325.00" y="570" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal" font-size="20" fill="#122F49">379</text>
+<text x="490.00" y="570" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal" font-size="20" fill="#122F49">389</text>
+<text x="660.00" y="570" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal" font-size="20" fill="#122F49">208</text>
+<text x="960.00" y="570" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#122F49">93</text>
+<text x="1254.00" y="570" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#006D68">-296</text>
+<text x="46.00" y="610" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="19" fill="#122F49">Burst</text>
+<text x="325.00" y="610" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal" font-size="20" fill="#122F49">69</text>
+<text x="490.00" y="610" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal" font-size="20" fill="#122F49">69</text>
+<text x="660.00" y="610" text-anchor="end" font-family="Arial, sans-serif" font-weight="normal" font-size="20" fill="#122F49">39</text>
+<text x="960.00" y="610" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#122F49">24</text>
+<text x="1254.00" y="610" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="20" fill="#006D68">-45</text>
+<text x="46.00" y="643" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="17" fill="#455D6D">All columns use the original order IDs and a common reference. A negative change means fewer delays above four minutes.</text>
+<line x1="32.00" y1="660" x2="1288.00" y2="660" stroke="#C8D6DD" stroke-width="1"/>
+<text x="36.00" y="700" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="23" fill="#122F49">Host time per episode</text>
+<text x="36.00" y="735" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="18" fill="#455D6D">291 pairs, 4 runs each</text>
+<text x="36.00" y="764" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="18" fill="#455D6D">Main39 uses its original code</text>
+<line x1="366.00" y1="682" x2="366.00" y2="769" stroke="#C8D6DD" stroke-width="1"/>
+<text x="390.00" y="704" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#455D6D">Main39</text>
+<text x="390.00" y="746" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="29" fill="#122F49">1,726.3 µs</text>
+<line x1="670.00" y1="682" x2="670.00" y2="769" stroke="#C8D6DD" stroke-width="1"/>
+<text x="694.00" y="704" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#455D6D">NoFast40</text>
+<text x="694.00" y="746" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="29" fill="#122F49">1,770.3 µs</text>
+<line x1="974.00" y1="682" x2="974.00" y2="769" stroke="#C8D6DD" stroke-width="1"/>
+<text x="998.00" y="704" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="19" fill="#455D6D">Main40</text>
+<text x="998.00" y="746" text-anchor="start" font-family="Arial, sans-serif" font-weight="bold" font-size="29" fill="#122F49">1,614.4 µs</text>
+<rect x="0" y="785" width="1320" height="43" fill="#EFF5F7"/>
+<text x="36.00" y="813" text-anchor="start" font-family="Arial, sans-serif" font-weight="normal" font-size="17" fill="#455D6D">Simulated releases and urgency. Timings include the controller and the plant. Earlier versions used these transaction windows.</text>
+</g></svg>

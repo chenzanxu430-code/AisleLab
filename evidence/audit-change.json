@@ -1,0 +1,8 @@
+{
+  "reason": "Native audit whitelist did not recognize Fixed35 as a budgeted controller. Added it to the two existing Fixed groups and repeated validation. No changes to dispatch, physics, data, forecasts, weights, C++ replay or statistics.",
+  "original": "0a68d010bac9f1b9f5f32fb0145531881b17ecb965b88f28042157e1e1b5b036",
+  "changes": {
+    "native/audit261.m": "8120471997a4917947a94e9705158c8fd8ea147d651d457eba5505e4b681b5d3",
+    "tools/lock35.py": "81baeefee2910436c72934b341b797767b77e198951805da7426062e140966c4"
+  }
+}
